@@ -1,0 +1,73 @@
+// Zed settings
+{
+
+  "buffer_font_weight": 400.0,
+  "buffer_font_family": "JetBrains Mono",
+  "cli_default_open_behavior": "existing_window",
+  "collaboration_panel": {
+    "button": false
+  },
+
+  "show_wrap_guides": true,
+  "wrap_guides": [80, 88],
+
+  "outline_panel": {
+    "button": false
+  },
+  "buffer_font_features": {
+    "calt":false
+  },
+  "toolbar":{
+    "breadcrumbs": false,
+
+  },
+  "terminal": {
+    "default_height": 220.0,
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "font_size": 13.0,
+    "show_count_badge": true
+  },
+  "auto_update": false,
+  "tab_bar": {
+    "show_nav_history_buttons": false
+  },
+  "tabs": {
+    "file_icons": true
+  },
+  "disable_ai": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "project_panel":{
+    "auto_fold_dirs": false,
+    "folder_indicator": "icon",
+    "indent_size": 12.0,
+    "dock": "left",
+    "sticky_scroll": false,
+    "indent_guides":{
+      "show":"never",
+    }
+  },
+
+
+  "indent_guides":{
+    "enabled": false,
+  },
+  "base_keymap": "VSCode",
+  "icon_theme": {
+    "mode": "light",
+    "light": "VSCode Icons",
+    "dark": "VSCode Icons"
+  },
+  "ui_font_size": 15,
+  "buffer_font_size": 18.0,
+  "theme": {
+    "mode": "dark",
+    "light": "JetBrains Islands Light",
+    "dark": "One Dark",
+  },
+}
