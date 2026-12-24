@@ -1,0 +1,60 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false,
+  },
+  "disable_ai": true,
+  "indent_guides": {
+    "enabled": false,
+  },
+  "project_panel": {
+    "auto_fold_dirs": false,
+    "folder_indicator": "icon",
+    "indent_size": 12.0,
+    "dock": "left",
+    "sticky_scroll": false,
+    "indent_guides": {
+      "show": "never",
+    },
+  },
+
+  "git": {
+    "disable_git": true,
+  },
+  "buffer_font_features": {
+    "calt": false,
+  },
+
+  "toolbar": {
+    "breadcrumbs": false,
+  },
+  "auto_update": false,
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+  },
+  "show_wrap_guides": true,
+  "wrap_guides": [80, 88],
+
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "base_keymap": "VSCode",
+  "icon_theme": "Zed (Default)",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "buffer_font_family": "JetBrains Mono",
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+}
