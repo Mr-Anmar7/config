@@ -15,7 +15,7 @@ sudo hostnamectl set-hostname your-new-hostname
 ```
 
 ### Remove Unwanted Pre-installed Apps
-Remove LibreOffice, Weather, Contacts, Document Scanner (`simple-scan`), and Characters (`gnome-characters`):
+Remove LibreOffice, Weather, Contacts, Simple Scan, and Gnome Characters`):
 ```bash
 sudo dnf remove libreoffice* gnome-weather gnome-contacts simple-scan gnome-characters
 ```
@@ -117,22 +117,7 @@ sudo dnf install openh264 gstreamer1-plugin-openh264 mozilla-openh264
 
 ---
 
-## 6. Essential Utilities & Boot Optimization
-
-### Install CLI & System Utilities
-```bash
-sudo dnf install fuse-libs fastfetch nvtop btop micro duf ncdu ntfs-3g wmctrl p7zip p7zip-plugins unrar lm_sensors
-```
-  
-### Speed Up Boot Time
-Disable the service that pauses boot while waiting for a network connection:
-```bash
-sudo systemctl disable NetworkManager-wait-online.service
-```
-
----
-
-## 7. GNOME Customization & Appearance
+## 6. GNOME Customization & Appearance
 
 Install Tweaks, Extensions Manager, themes, icons, and the JetBrains Mono font:
 ```bash
@@ -142,6 +127,38 @@ OR just add the buttons
 ```bash
 gsettings set org.gnome.desktop.wm.preferences button-layout 'appmenu:minimize,maximize,close'
 # gsettings set org.gnome.desktop.interface icon-theme 'Yaru'
+```
+Extensions 
+  * Hot Edge
+  * Caffeine 
+  * AppIndicator
+
+---
+
+## 7. Essential Utilities & Boot Optimization
+
+### Install CLI & System Utilities
+```bash
+sudo dnf install fuse-libs fastfetch nvtop btop micro duf ncdu lm_sensors ntfs-3g wmctrl p7zip p7zip-plugins unrar
+```
+  
+### Speed Up Boot Time
+Disable the service that pauses boot while waiting for a network connection:
+```bash
+sudo systemctl disable NetworkManager-wait-online.service
+```
+
+### Install Flatpak Apps
+```bash
+flatpak install flathub io.github.kolunmi.Bazaar
+flatpak install flathub io.github.diegopvlk.Cine
+flatpak install flathub io.gitlab.librewolf-community
+flatpak install flathub com.github.unrud.VideoDownloader
+flatpak install flathub de.haeckerfelix.Fragments
+```
+OR 
+```bash
+sudo dnf install qbittorrent
 ```
 
 ---
@@ -187,6 +204,12 @@ Verify root login:
 mysql -u root -p
 ```
 
+Disable service if not needed
+```bash
+sudo systemctl stop mysqld
+sudo systemctl disable mysqld
+```
+
 ### PHP & Composer
 Install PHP with common extensions and Composer:
 ```bash
@@ -198,3 +221,15 @@ Install the Zed code editor via its official install script:
 ```bash
 curl -f https://zed.dev/install.sh | sh
 ```
+
+### Install Fresh Editor
+```bash
+curl -fsSL https://raw.githubusercontent.com/sinelaw/fresh/refs/heads/master/scripts/install.sh | sh
+```
+
+### Steam
+Install the Steam Game Launcher via RPM official:
+```bash
+sudo dnf install steam
+```
+*(First run from terminal incase of errors.)*
