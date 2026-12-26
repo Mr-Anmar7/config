@@ -222,7 +222,7 @@ Install the Zed code editor via its official install script:
 curl -f https://zed.dev/install.sh | sh
 ```
 
-### Install Fresh Editor
+### Fresh Editor
 ```bash
 curl -fsSL https://raw.githubusercontent.com/sinelaw/fresh/refs/heads/master/scripts/install.sh | sh
 ```
